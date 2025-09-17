@@ -1,5 +1,5 @@
 <!-- Banner / Header -->
-<h1 align="center">Hey there 👋, I'm Sagar Singh</h1>
+<h1 align="center">Hi 👋, I'm Sagar Singh</h1>
 <h3 align="center">🚀 MERN Stack | Problem Solver | Tech Enthusiast</h3>
 
 ---
