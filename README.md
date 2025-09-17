@@ -9,7 +9,7 @@
 - 🌱 Exploring **Node.js & Scalable Backend Architecture**
 - 💻 Frontend: **React, TypeScript, TailwindCSS** 
 - 💡 Love discussing **C++**, **JavaScript**, and backend optimizations  
-- 📫 Reach me at **arpitsharma1263@gmail.com**  
+- 📫 Reach me at **sagarsingh33693@gmail.com**  
 
 ---
 
